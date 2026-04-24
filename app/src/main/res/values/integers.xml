@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="forecast_days">7</integer>
+    <integer name="loading_image_size">200</integer>
+    <integer name="animation_duration_ms">300</integer>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_small">4dp</dimen>
+    <dimen name="padding_medium">8dp</dimen>
+    <dimen name="padding_default">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_large_80">80dp</dimen>
+
+    <dimen name="card_spacing">6dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+
+    <dimen name="weather_icon_size">64dp</dimen>
+    <dimen name="small_icon_size">24dp</dimen>
+    <dimen name="icon_size_medium">48dp</dimen>
+
+    <dimen name="temperature_large">48sp</dimen>
+    <dimen name="text_size_subtitle">16sp</dimen>
+    <dimen name="text_size_body">13sp</dimen>
+
+    <dimen name="detail_icon_size">20dp</dimen>
+    <dimen name="detail_row_spacing">12dp</dimen>
+    <dimen name="chart_height">180dp</dimen>
+
+    <dimen name="header_corner_radius">20dp</dimen>
+    <dimen name="header_height">150dp</dimen>
+    <dimen name="card_elevation">8dp</dimen>
+    <dimen name="card_elevation_selected">6dp</dimen>
+
+    <dimen name="day_icon_size">40dp</dimen>
+    <dimen name="day_weather_icon">24dp</dimen>
+
+    <dimen name="chip_icon_size">16dp</dimen>
+    <dimen name="chip_close_icon">12dp</dimen>
+    <dimen name="chip_corner_radius">16dp</dimen>
+
+    <dimen name="detail_card_corner_radius">24dp</dimen>
+    <dimen name="detail_card_elevation">12dp</dimen>
+    <dimen name="detail_header_height">280dp</dimen>
+    <dimen name="detail_weather_icon">72dp</dimen>
+    <dimen name="icon_stroke">3dp</dimen>
+
+    <dimen name="section_corner_radius">20dp</dimen>
+    <dimen name="section_elevation">4dp</dimen>
+
+    <dimen name="hourly_card_elevation">6dp</dimen>
+    <dimen name="hourly_icon_bg">36dp</dimen>
+    <dimen name="hourly_icon">24dp</dimen>
+
+    <dimen name="detail_item_bg">40dp</dimen>
+
+    <dimen name="error_card_corner_radius">20dp</dimen>
+    <dimen name="error_card_elevation">8dp</dimen>
+    <dimen name="error_icon_size">56dp</dimen>
+    <dimen name="error_icon_stroke">2.5dp</dimen>
+
+    <dimen name="animation_duration">300dp</dimen>
+
+    <dimen name="landscape_left_panel">280dp</dimen>
+</resources>

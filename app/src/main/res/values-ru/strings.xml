@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Погода</string>
+
+    <!-- Главный экран -->
+    <string name="city_hint">Введите название города</string>
+    <string name="search_button">Узнать погоду</string>
+    <string name="forecast_title">Прогноз для %1$s, %2$s</string>
+    <string name="tap_hint">Нажмите на день для подробностей</string>
+    <string name="hourly_count">Почасовых записей: %1$d</string>
+    <string name="error_message">Ошибка: %1$s</string>
+    <string name="city_not_found">Город \'%1$s\' не найден</string>
+    <string name="loading">Загрузка прогноза...</string>
+
+    <!-- Детальный экран -->
+    <string name="back">Назад</string>
+    <string name="max_temp">Максимум</string>
+    <string name="min_temp">Минимум</string>
+    <string name="hourly_forecast">Почасовой прогноз</string>
+    <string name="no_hourly_data">Нет почасовых данных для этого дня</string>
+    <string name="feels_like">Ощущается как</string>
+    <string name="wind_speed">Ветер</string>
+    <string name="humidity">Влажность</string>
+    <string name="pressure">Давление</string>
+    <string name="sunrise">Восход</string>
+    <string name="sunset">Закат</string>
+
+    <!-- Детали погоды -->
+    <string name="feels_like_label">Ощущается</string>
+    <string name="humidity_label">Влажность</string>
+    <string name="wind_label">Ветер</string>
+    <string name="pressure_label">Давление</string>
+    <string name="mps_unit">м/с</string>
+    <string name="hpa_unit">гПа</string>
+
+    <!-- Форматы -->
+    <string name="temp_format">%1$.0f°</string>
+    <string name="temp_range">%1$.0f° / %2$.0f°</string>
+    <string name="wind_format">%1$.1f м/с</string>
+    <string name="humidity_format">%1$.0f%%</string>
+    <string name="pressure_format">%1$.0f гПа</string>
+
+    <!-- Описания погоды -->
+    <string name="weather_clear">Ясно</string>
+    <string name="weather_partly_cloudy">Переменная облачность</string>
+    <string name="weather_fog">Туман</string>
+    <string name="weather_drizzle">Морось</string>
+    <string name="weather_freezing_drizzle">Ледяная морось</string>
+    <string name="weather_rain">Дождь</string>
+    <string name="weather_freezing_rain">Ледяной дождь</string>
+    <string name="weather_snow">Снег</string>
+    <string name="weather_snow_grains">Снежные зерна</string>
+    <string name="weather_showers">Ливень</string>
+    <string name="weather_snowfall">Снегопад</string>
+    <string name="weather_thunderstorm">Гроза</string>
+    <string name="weather_thunderstorm_hail">Гроза с градом</string>
+    <string name="weather_unknown">Неизвестно (%1$d)</string>
+
+    <!-- Описания погоды для почасового прогноза-->
+    <string name="weather_short_clear">Ясно</string>
+    <string name="weather_short_partly_cloudy">Малооблачно</string>
+    <string name="weather_short_cloudy">Облачно</string>
+    <string name="weather_short_overcast">Пасмурно</string>
+    <string name="weather_short_fog">Туман</string>
+    <string name="weather_short_drizzle">Морось</string>
+    <string name="weather_short_freezing_drizzle">Лед. морось</string>
+    <string name="weather_short_light_rain">Неб. дождь</string>
+    <string name="weather_short_rain">Дождь</string>
+    <string name="weather_short_heavy_rain">Ливень</string>
+    <string name="weather_short_freezing_rain">Лед. дождь</string>
+    <string name="weather_short_light_snow">Неб. снег</string>
+    <string name="weather_short_snow">Снег</string>
+    <string name="weather_short_heavy_snow">Снегопад</string>
+    <string name="weather_short_snow_grains">Снег. зёрна</string>
+    <string name="weather_short_showers">Ливень</string>
+    <string name="weather_short_thunderstorm">Гроза</string>
+    <string name="weather_short_thunderstorm_hail">Гроза, град</string>
+
+    <string name="days_count">дней</string>
+
+    <string name="weather_map">Карта погоды</string>
+    <string name="map_data_source">Данные: Open-Meteo Weather Maps</string>
+
+    <string name="saved_cities">Сохранённые города</string>
+    <string name="add_city_hint">+ Добавьте город</string>
+    <string name="max_cities_reached">Максимум 3 города</string>
+
+    <string name="remove_city">Удалить город</string>
+    <string name="max_cities">Макс. %1$d</string>
+    <string name="select_day_hint">Выберите день слева</string>
+    <string name="day_statistics">Статистика дня</string>
+
+    <!-- График -->
+    <string name="chart_title">Температура по часам</string>
+    <string name="stat_max">Макс</string>
+    <string name="stat_min">Мин</string>
+    <string name="stat_avg">Сред</string>
+    <string name="stat_wind">Ветер</string>
+    <string name="now_label">Сейчас</string>
+
+    <!-- API параметры -->
+    <string name="api_hourly_params">temperature_2m,weather_code,relative_humidity_2m,wind_speed_10m</string>
+    <string name="api_daily_params">temperature_2m_max,temperature_2m_min,weather_code,sunrise,sunset,precipitation_sum,wind_speed_10m_max</string>
+
+</resources>
