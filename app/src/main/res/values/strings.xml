@@ -1,3 +1,95 @@
 <resources>
-    <string name="app_name">Weather Forecast</string>
+    <string name="app_name">Weather</string>
+
+    <string name="city_hint">Enter city name</string>
+    <string name="search_button">Get weather</string>
+    <string name="forecast_title">Forecast for %1$s, %2$s</string>
+    <string name="tap_hint">Tap on a day for details</string>
+    <string name="hourly_count">Hourly records: %1$d</string>
+    <string name="error_message">Error: %1$s</string>
+    <string name="city_not_found">City \'%1$s\' not found</string>
+    <string name="loading">Loading forecast…</string>
+
+    <string name="back">Back</string>
+    <string name="max_temp">Maximum</string>
+    <string name="min_temp">Minimum</string>
+    <string name="hourly_forecast">Hourly Forecast</string>
+    <string name="no_hourly_data">No hourly data for this day</string>
+    <string name="feels_like">Feels like</string>
+    <string name="wind_speed">Wind</string>
+    <string name="humidity">Humidity</string>
+    <string name="pressure">Pressure</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+
+    <string name="feels_like_label">Feels like</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind</string>
+    <string name="pressure_label">Pressure</string>
+    <string name="mps_unit">m/s</string>
+    <string name="hpa_unit">hPa</string>
+
+    <string name="temp_format">%1$.0f°</string>
+    <string name="temp_range">%1$.0f° / %2$.0f°</string>
+    <string name="wind_format">%1$.1f m/s</string>
+    <string name="humidity_format">%1$.0f%%</string>
+    <string name="pressure_format">%1$.0f hPa</string>
+
+    <string name="weather_clear">Clear</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_fog">Fog</string>
+    <string name="weather_drizzle">Drizzle</string>
+    <string name="weather_freezing_drizzle">Freezing drizzle</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_snow_grains">Snow grains</string>
+    <string name="weather_showers">Showers</string>
+    <string name="weather_snowfall">Snowfall</string>
+    <string name="weather_thunderstorm">Thunderstorm</string>
+    <string name="weather_thunderstorm_hail">Thunderstorm with hail</string>
+    <string name="weather_unknown">Unknown (%1$d)</string>
+
+    <string name="weather_short_clear">Clear</string>
+    <string name="weather_short_partly_cloudy">Partly cloudy</string>
+    <string name="weather_short_cloudy">Cloudy</string>
+    <string name="weather_short_overcast">Overcast</string>
+    <string name="weather_short_fog">Fog</string>
+    <string name="weather_short_drizzle">Drizzle</string>
+    <string name="weather_short_freezing_drizzle">Frz. drizzle</string>
+    <string name="weather_short_light_rain">Light rain</string>
+    <string name="weather_short_rain">Rain</string>
+    <string name="weather_short_heavy_rain">Heavy rain</string>
+    <string name="weather_short_freezing_rain">Frz. rain</string>
+    <string name="weather_short_light_snow">Light snow</string>
+    <string name="weather_short_snow">Snow</string>
+    <string name="weather_short_heavy_snow">Heavy snow</string>
+    <string name="weather_short_snow_grains">Snow grains</string>
+    <string name="weather_short_showers">Showers</string>
+    <string name="weather_short_thunderstorm">Thunderstorm</string>
+    <string name="weather_short_thunderstorm_hail">Thunder, hail</string>
+
+    <string name="days_count">days</string>
+
+    <string name="weather_map">Weather Map</string>
+    <string name="map_data_source">Data: Open-Meteo Weather Maps</string>
+
+    <string name="saved_cities">Saved Cities</string>
+    <string name="add_city_hint">+ Add city</string>
+    <string name="max_cities_reached">Maximum of 3 cities</string>
+
+    <string name="remove_city">Remove city</string>
+    <string name="max_cities">Max. %1$d</string>
+    <string name="select_day_hint">Select a day on the left</string>
+    <string name="day_statistics">Day Statistics</string>
+
+    <string name="chart_title">Hourly Temperature</string>
+    <string name="stat_max">Max</string>
+    <string name="stat_min">Min</string>
+    <string name="stat_avg">Avg</string>
+    <string name="stat_wind">Wind</string>
+    <string name="now_label">Now</string>
+
+    <string name="api_hourly_params">temperature_2m,weather_code,relative_humidity_2m,wind_speed_10m</string>
+    <string name="api_daily_params">temperature_2m_max,temperature_2m_min,weather_code,sunrise,sunset,precipitation_sum,wind_speed_10m_max</string>
 </resources>
